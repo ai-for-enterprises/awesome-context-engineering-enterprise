@@ -182,6 +182,7 @@ AI tools for generating, maintaining, and searching technical documentation and 
 - **[README-AI](https://github.com/eli64s/readme-ai)**: Open-source CLI for auto-generating README files from repository structure and code analysis. `#open-source`
 - **[RetrieveIT.ai](https://retrieveit.ai)**: Semantic search across codebases and documentation with AI-powered knowledge generation, auto-generated code-maps, and workspace-level access controls. `#enterprise`
 - **[Theneo](https://theneo.io)**: AI-powered API documentation generator with interactive examples and team collaboration. `#freemium`
+- **[ClickHouse Loom](https://github.com/ClickHouse/loom)**: Open-source (Apache-2.0), self-hosted server that links internal engineering docs, runbooks and specs to the functions and files they describe, and marks a section changed, moved or missing when a commit touches that code. Coding agents read the docs, a shared code index and team memory from the same server over MCP, with per-agent tokens scoped to namespaces. `#open-source` `#self-hosted`
 
 ---
 
