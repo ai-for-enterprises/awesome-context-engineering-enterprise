@@ -152,6 +152,7 @@ AI-powered test generation, visual testing, predictive test selection, and end-t
 - **[DiffBlue Cover](https://diffblue.com)**: Autonomous unit test generation for Java codebases with regression test maintenance. `#enterprise`
 - **[Launchable](https://launchableinc.com)**: Predictive test selection using ML to run the most relevant tests first, cutting CI time. `#paid`
 - **[TestRigor](https://testrigor.com)**: Plain English test automation that generates and maintains tests from natural language descriptions. `#paid`
+- **[NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi)**: Compares recorded steps across n8n agent workflows and produces mission manifests that an integrator can inspect during regression testing. `#open-source`
 
 ---
 
